@@ -29,7 +29,7 @@ export default function Frota() {
             background: "#172235",
             padding: "20px",
             borderRadius: "12px"
-          }}>
+          }} onClick={() => window.location.href = "/frota/cadastro"}>
             <h2>{v.emoji}</h2>
             <h3>{v.quantidade}</h3>
             <p>{v.tipo}</p>
