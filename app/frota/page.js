@@ -23,7 +23,7 @@ export default function Frota() {
         display: "grid",
         gridTemplateColumns: "repeat(2, 1fr)",
         gap: "12px"
-      }} onClick={() => window.location.href = "/frota/cadastro"}>
+      }}>={() => window.location.href = "/frota/cadastro"}>
         {veiculos.map((v) => (
           <div key={v.tipo} style={{
             background: "#172235",
