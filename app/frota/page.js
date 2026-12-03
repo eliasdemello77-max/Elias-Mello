@@ -56,7 +56,7 @@ export default function Frota() {
         border: "none",
         borderRadius: "10px",
         fontSize: "16px"
-      }}>
+      }} onClick={() => window.location.href = "/frota/cadastro"}>
         + Cadastrar veículo
       </button>
     </main>
