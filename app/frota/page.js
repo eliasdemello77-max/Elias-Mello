@@ -42,7 +42,7 @@ export default function Frota() {
         padding: "20px",
         borderRadius: "12px",
         marginTop: "20px"
-      }}>
+      }} onClick={() => window.location.href = "/frota/cadastro"}>
         <h2>Total de veículos</h2>
         <h1>7</h1>
       </div>
